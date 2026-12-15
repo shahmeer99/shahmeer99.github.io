@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammad Shahmeer Ahmad</title>
+<meta name="description" content="Mohammad Shahmeer Ahmad, PhD student in Computer Science at Georgia Tech. Research on data systems, LLMs, tables, and search.">
+<style>
+  :root {
+    --text: #1f2328;
+    --muted: #5b636e;
+    --accent: #003057; /* Georgia Tech navy */
+    --gold: #b3a369;   /* Georgia Tech gold */
+    --rule: #e3e6ea;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font: 17px/1.6 Georgia, "Iowan Old Style", "Times New Roman", serif;
+    color: var(--text);
+    background: #fff;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 24px 72px; }
+  a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(0,48,87,.25); }
+  a:hover { border-bottom-color: var(--accent); }
+  h1, h2, .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  header { display: flex; gap: 32px; align-items: center; }
+  header img {
+    width: 168px; height: 168px; border-radius: 50%; object-fit: cover; flex-shrink: 0;
+    border: 3px solid var(--gold);
+  }
+  h1 { font-size: 2rem; margin: 0 0 4px; color: var(--accent); letter-spacing: -.01em; }
+  .role { margin: 0 0 14px; color: var(--muted); }
+  .contact { font-size: .93rem; line-height: 1.7; margin: 0; }
+  .contact span { color: var(--muted); display: inline-block; min-width: 64px; }
+  .links { margin-top: 10px; font-size: .93rem; }
+  .links a { margin-right: 14px; }
+  h2 {
+    font-size: 1.05rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent);
+    margin: 48px 0 14px; padding-bottom: 6px; border-bottom: 2px solid var(--rule);
+  }
+  ul.pubs { list-style: none; padding: 0; margin: 0; }
+  ul.pubs li { margin-bottom: 18px; }
+  .ptitle { font-weight: bold; }
+  .authors { color: var(--muted); font-size: .95rem; }
+  .venue { font-style: italic; font-size: .95rem; }
+  .tag {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: .72rem; font-weight: 600; color: var(--accent); background: #eef2f6;
+    padding: 1px 7px; border-radius: 4px; margin-left: 6px; vertical-align: 2px;
+  }
+  .me { color: var(--text); font-weight: bold; }
+  .plinks { font-size: .88rem; }
+  .plinks a { margin-right: 10px; }
+  ul.plain { padding-left: 20px; }
+  ul.plain li { margin-bottom: 8px; }
+  .when { color: var(--muted); font-size: .9rem; }
+  footer { margin-top: 56px; color: var(--muted); font-size: .85rem; border-top: 1px solid var(--rule); padding-top: 16px; }
+  @media (max-width: 600px) {
+    header { flex-direction: column; text-align: center; gap: 18px; }
+    .contact span { min-width: 0; margin-right: 6px; }
+  }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <img src="assets/photo.jpg" alt="Photo of Mohammad Shahmeer Ahmad">
+  <div>
+    <h1>Mohammad Shahmeer Ahmad</h1>
+    <p class="role">PhD Student, School of Computer Science<br>Georgia Institute of Technology</p>
+    <p class="contact sans">
+      <span>Email</span> <a href="mailto:mshahmeer99@gmail.com">mshahmeer99@gmail.com</a><br>
+      <span>Office</span> Klaus Advanced Computing Building, 266 Ferst Dr NW, Atlanta, GA 30332
+    </p>
+    <div class="links sans">
+      <a href="https://scholar.google.com/scholar?q=%22MS+Ahmad%22+HCT-QA+RetClean">Google Scholar</a>
+      <a href="https://github.com/shahmeer99">GitHub</a>
+    </div>
+  </div>
+</header>
+
+<h2>About</h2>
+<p>
+  I am a second-year PhD student in Computer Science at Georgia Tech, working in the
+  Database and D2I labs, advised by
+  <a href="https://kexinrong.github.io/">Prof. Kexin Rong</a> and
+  <a href="https://faculty.cc.gatech.edu/~jarulraj/">Prof. Joy Arulraj</a>.
+  Before my PhD, I spent over three years as a research engineer at the
+  Qatar Computing Research Institute (QCRI), where I helped build
+  <strong>Fanar</strong>, a bilingual Arabic&ndash;English LLM trained from scratch,
+  working across the pipeline from curating hundreds of billions of tokens to distributed pre-training.
+</p>
+
+<h2>Research Interests</h2>
+<p>
+  I work at the intersection of <strong>data management</strong> and <strong>large language models</strong>.
+  I am interested in making AI systems more useful on real data, which is often messy,
+  tabular, and spread across large data lakes. My current directions are:
+</p>
+<ul class="plain">
+  <li><strong>Knowledge distillation for local models:</strong> how knowledge curated offline from large models can make small, local models more capable at runtime.</li>
+  <li><strong>Representations for search at scale:</strong> which data representations enable faster, more scalable, and more precise retrieval.</li>
+  <li><strong>LLMs over tables and data lakes:</strong> question answering over complex human-centric tables, data cleaning, and cross-modal data discovery.</li>
+  <li><strong>Data efficiency:</strong> curating and selecting training data so that groups with limited resources can still build strong models.</li>
+</ul>
+
+<h2>Publications</h2>
+<ul class="pubs">
+  <li>
+    <div class="ptitle">HCT-QA: A Benchmark for Question Answering on Human-Centric Tables <span class="tag">ICDE 2026</span></div>
+    <div class="authors"><span class="me">M. S. Ahmad</span>, Z. A. Naeem, M. Aupetit, A. Elmagarmid, M. Eltabakh, X. Ma, et al.</div>
+    <div class="venue">42nd IEEE International Conference on Data Engineering (ICDE), 2026</div>
+    <div class="plinks sans"><a href="https://scholar.google.com/scholar?q=HCT-QA%3A+A+Benchmark+for+Question+Answering+on+Human-Centric+Tables">Paper</a></div>
+  </li>
+  <li>
+    <div class="ptitle">Fanar 2.0: Arabic Generative AI Stack <span class="tag">arXiv 2026</span></div>
+    <div class="authors">U. Abbas, <span class="me">M. S. Ahmad</span>, M. Ahmad, A. Al-Homaid, A. Al-Nuaimi, E. Altinisik, et al.</div>
+    <div class="venue">arXiv preprint arXiv:2603.16397</div>
+    <div class="plinks sans"><a href="https://arxiv.org/abs/2603.16397">arXiv</a></div>
+  </li>
+  <li>
+    <div class="ptitle">Fanar: An Arabic-Centric Multimodal Generative AI Platform <span class="tag">arXiv 2025</span></div>
+    <div class="authors">Fanar Team, U. Abbas, <span class="me">M. S. Ahmad</span>, F. Alam, E. Altinisik, E. Asgari, Y. Boshmaf, et al.</div>
+    <div class="venue">arXiv preprint arXiv:2501.13944</div>
+    <div class="plinks sans"><a href="https://arxiv.org/abs/2501.13944">arXiv</a></div>
+  </li>
+  <li>
+    <div class="ptitle">The Convergence of Occupations: Evidence from Online Job Posts <span class="tag">SSRN</span></div>
+    <div class="authors"><span class="me">M. S. Ahmad</span>, A. Antoniades, M. Chatzikonstantinou</div>
+    <div class="venue">Working paper, SSRN 5096487</div>
+    <div class="plinks sans"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5096487">SSRN</a> <a href="https://github.com/shahmeer99/occupational_distance_dashboard">Dashboard code</a></div>
+  </li>
+  <li>
+    <div class="ptitle">RetClean: Retrieval-Based Tabular Data Cleaning Using LLMs and Data Lakes <span class="tag">VLDB 2024</span></div>
+    <div class="authors">Z. A. Naeem, <span class="me">M. S. Ahmad</span>, M. Y. Eltabakh, M. Ouzzani, N. Tang</div>
+    <div class="venue">Proceedings of the VLDB Endowment, 2024</div>
+    <div class="plinks sans"><a href="https://scholar.google.com/scholar?q=RetClean%3A+Retrieval-Based+Tabular+Data+Cleaning+Using+LLMs+and+Data+Lakes">Paper</a></div>
+  </li>
+  <li>
+    <div class="ptitle">Cross Modal Data Discovery over Structured and Unstructured Data Lakes <span class="tag">VLDB 2023</span></div>
+    <div class="authors">M. Eltabakh, M. Kunjir, A. Elmagarmid, <span class="me">M. S. Ahmad</span></div>
+    <div class="venue">Proceedings of the VLDB Endowment, Vol. 16, 2023</div>
+    <div class="plinks sans"><a href="https://scholar.google.com/scholar?q=Cross+Modal+Data+Discovery+over+Structured+and+Unstructured+Data+Lakes">Paper</a> <a href="https://github.com/shahmeer99/CMDL">Code</a></div>
+  </li>
+</ul>
+
+<h2>Talks</h2>
+<ul class="plain">
+  <!-- Add talks here, e.g.:
+  <li>Title of talk. <em>Venue / Seminar</em>, City. <span class="when">Month Year</span> &middot; <a href="#">Slides</a></li>
+  -->
+  <li>HCT-QA: A Benchmark for Question Answering on Human-Centric Tables. <em>IEEE ICDE</em>. <span class="when">2026</span></li>
+</ul>
+
+<footer class="sans">Last updated December 2026.</footer>
+
+</main>
+</body>
+</html>
